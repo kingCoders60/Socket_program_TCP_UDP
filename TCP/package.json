@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "netcat": "^0.0.2"
+  }
+}
